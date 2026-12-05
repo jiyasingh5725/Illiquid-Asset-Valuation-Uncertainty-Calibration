@@ -1,5 +1,9 @@
 # BondIQ — Illiquid Fixed-Income Valuation & Uncertainty Calibration Engine
 
+**Candidate Name:** Jiya Singh
+**College Roll Number:** 23BCE10406
+**Selected Problem Statement Identifier & Title:** Problem 2:Illiquid Asset Valuation & Uncertainty Calibration
+
 BondIQ is an end-to-end fixed-income valuation, uncertainty quantification, and analytics platform designed for **non-actively traded (illiquid) bonds**. Rather than outputting an overconfident point price, BondIQ pairs deterministic discounted cash-flow (DCF) financial mathematics with machine-learning fair-value estimation, **finite-sample split conformal prediction intervals**, quantile regression diagnostics, out-of-distribution (OOD) detection, SHAP-based explainability, and covariance-aware portfolio aggregation.
 
 > **Synthetic Data Disclosure:** The bundled dataset ([data/synthetic_bonds.csv](data/synthetic_bonds.csv)) and panel training set are **simulated synthetic data** (`is_synthetic=True`, `data_source="synthetic_simulated"`). They are intended solely for pipeline validation and uncertainty calibration demonstration, not as real market transactions.
